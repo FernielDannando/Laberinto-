@@ -1,3 +1,26 @@
+# Maze Solver with Portals
+
+An academic Python and Pygame project visualizing recursive maze traversal. The implemented program generates an entrance, exit and portal positions, explores paths and displays the solution process.
+
+## Run locally
+
+```bash
+python -m pip install pygame
+python main.py
+```
+
+A desktop display is required. Close the Pygame window to exit. The commands are based on the current source; execution was not retested for this documentation update.
+
+## Team
+
+- Fernando Daniel Padilla Gonzalez: frontend/visualization
+- Christopher Alcocer: backend/search logic
+
+The original project plan below includes proposed features and milestones, not a claim that every planned feature is implemented.
+
+<details>
+<summary>Original project plan (Spanish)</summary>
+
 # Laberinto-
 
 **Fernando Daniel Padilla Gonzalez, hace front end **
@@ -142,3 +165,6 @@ Commit 4 (21 de octubre):
 Backend: Optimización del algoritmo, pruebas con laberintos complejos.
 Frontend: Finalización de la interfaz gráfica y visualización completa del proceso.
 
+
+
+</details>
